@@ -69,7 +69,7 @@ For your own safety and security, **DO NOT INSTALL FROM ANYWHERE ELSE!**
 As an additional precaution, you should only allow **"site access"** to the WhaleVault extension in Chrome for those trusted websites that require it.
 
 ## Libraries Used
-`jquery.js` (v3.3.1), `whale-1.0.0.js` (v1.0.0 beta, maintained by author), and the `eosjs-*.js` libraries (v20.0.0), built directly from nodejs via webpack: https://github.com/EOSIO/eosjs/releases/tag/20.0.0
+`jquery.js` (v3.3.1), `whale-1.0.0.js` (v1.0.0 beta, maintained by author), `hash-wasm.js` (v4.12.0), and the `eosjs-*.js` libraries (v20.0.0), built directly from nodejs via webpack: https://github.com/EOSIO/eosjs/releases/tag/20.0.0
 
 ## Example
 
